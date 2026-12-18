@@ -28,6 +28,12 @@ impl Entity {
     }
 }
 
+impl Default for Entity {
+    fn default() -> Self {
+        Self::DANGLING
+    }
+}
+
 impl FromStr for Entity {
     type Err = ();
 
